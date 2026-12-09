@@ -1,0 +1,69 @@
+<!--Filipe Lira de Farias-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>As Aventuras de Cláudio: O Livro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><u><b>As Aventuras de Cláudio</b></u></header>
+    <div class="TextoCentro">O Livro mais vendido de 2025.</div>
+    <br>
+    <div class="ImagemCentro">
+        <img src="imagens/Livro.png"
+        alt="Livro: As Aventuras de Cláudio"
+        width="400" height="600"
+        style="text-align: center">
+    </div>
+    <div class="Navegacao">
+        <h3>Navegação</h3>
+        <li><a href="#livro">O Livro</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="#rodape">Rodapé</a></li>
+    </div>
+    <hr>
+    <br>
+    <div id="livro" class="Titulo"><u><b>O Livro</b></u></div>
+    <br>
+    <div class="Texto"><b>As Aventuras de Cláudio</b> foi o livro mais vendido do mundo em 2025, vendendo mais de 12 milhões de cópias ao redor do globo, e não foi coincidência.
+    O livro mistura personagens envolventes, um mundo extremamente imersivo e uma história única, criando um livro digno do trono do livro mais vendido de 2025.
+    O livro recebeu diversas premiações, incluindo "Melhor História", "Melhores Personagens" dentre outros prêmios.
+    O autor, Assis com Machado, está a 10 anos escrevendo livros e se tornou um ícone de como um pequeno escritor com talento pode se tornar um dos maiores escritores da década.
+    O livro está a venda tanto como E-Book como também livro de capa dura.</div>
+    <br>
+    <hr>
+<div id="contato" class="Titulo"><b>Contato</b></div>
+<br>
+<div class="Texto">Insira aqui suas informações para garantir a sua cópia. Você receberá um E-Mail quando suas informações forem confirmadas. Instruções para a compra do livro seguirão no E-Mail enviado.</div>
+<form action="/enviar.php" method="post">
+  <label for="pnome">Primeiro Nome</label>
+  <input type="text" id="pnome" name="primeironome" placeholder="Seu Primeiro Nome...">
+
+  <label for="unome">Último Nome</label>
+  <input type="text" id="unome" name="ultimonome" placeholder="Seu Último Nome...">
+
+  <label for="email">E-mail</label>
+  <input type="email" id="email" name="email" placeholder="Seu E-mail...">
+
+  <label for="opcao">Opção de Livro</label>
+  <select id="opcao" name="opcao">
+    <option value="ebook">E-Book</option>
+    <option value="capadura">Capa Dura</option>
+  </select>
+  
+  <input type="submit" value="Enviar">
+</form>
+<br>
+<hr>
+<br>
+<div id="rodape" class="Titulo"><b>Direitos Autorais</b></div>
+    <br>
+    <div class="TextoRodape">Direitos autorais: Assis com Machado 2026. Não roube esse livro, o escritor passará fome se você, sim, VOCÊ, não comprar esse livro imediatamente. Deveriamos escrever sobre o copyright
+        deste livro, porém vamos ser sinceros, quem lê o copyright de qualquer maneira? Certamente ninguém.
+        Enfim, pretenda que tem várias linhas de text sobre direitos autorais aqui, dizendo coisas como você não pode vender o livro como o seu própio, dizendo que você mesmo escreveu e publicou ele e etc.
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
